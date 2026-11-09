@@ -1,3 +1,6 @@
+[399025323_Automated_Verification_of_English_Proficiency_Test_Scores_Using_OCR_for_Graduation_Qualification
+](https://www.researchgate.net/publication/399025323_Automated_Verification_of_English_Proficiency_Test_Scores_Using_OCR_for_Graduation_Qualification)
+
 <div align="center">
 
 # OCR English Proficiency Verification
